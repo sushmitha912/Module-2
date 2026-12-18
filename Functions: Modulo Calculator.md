@@ -11,9 +11,17 @@ To write a Python program that defines a function which accepts two values and r
 5. Call the `result` function with the user-provided values.
 
 ## 🧾 Program
+~~~
+def result(a, b):
+    print(a % b)
 
-Add code Here
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
 
+result(a, b)
+~~~
 ## Output
+<img width="241" height="50" alt="image" src="https://github.com/user-attachments/assets/479b9f33-3b7d-45d1-bda2-8b8bf1328e7f" />
 
 ## Result
+Thus, To write a Python program that defines a function which accepts two values and returns their **modulo** using the `%` operator is done
